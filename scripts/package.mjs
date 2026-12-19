@@ -45,6 +45,6 @@ for(const name of themeDirs){
 if(themeEntries.some(p=>forbiddenNames.test(p)))throw Error('Forbidden file detected in companion theme package list');
 execFileSync('tar',['-a','-cf','release/'+themes,'-C','companion-themes',...themeEntries],{stdio:'inherit'});
 
-for(const doc of ['INSTALLATION.md','CHANGELOG.md','RELEASE_NOTES.md'])copyFileSync(doc,'release/'+doc);
+for(const [src,dest] of [['docs/INSTALLATION.md','INSTALLATION.md'],['CHANGELOG.md','CHANGELOG.md'],['docs/releases/RELEASE_NOTES.md','RELEASE_NOTES.md']])copyFileSync(src,'release/'+dest);
 writeFileSync('release/CHECKSUMS.sha256',files.map(file=>createHash('sha256').update(readFileSync('release/'+file)).digest('hex')+'  '+file).join('\n')+'\n');
 console.log(JSON.stringify({version,packaged:files,themeEntries:themeEntries.length},null,2));

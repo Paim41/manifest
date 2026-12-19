@@ -253,7 +253,7 @@ export function Landing({ onOpenDemo }: { onOpenDemo: () => void }) {
           <a href={REPO_URL} target="_blank" rel="noreferrer">GitHub</a>
           <a href={RELEASE_URL} target="_blank" rel="noreferrer">Releases</a>
           <a href="#installation">Installation</a>
-          <a href={`${REPO_URL}/blob/main/PRIVACY.md`} target="_blank" rel="noreferrer">Privacy</a>
+          <a href={`${REPO_URL}/blob/main/docs/PRIVACY.md`} target="_blank" rel="noreferrer">Privacy</a>
           <a href={`${REPO_URL}/blob/main/LICENSE`} target="_blank" rel="noreferrer">MIT License</a>
         </div>
       </footer>
