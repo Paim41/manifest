@@ -1,0 +1,3 @@
+@font-face{font-family:'Barlow Condensed';src:url('/fonts/clock.woff2') format('woff2');font-weight:900;font-style:italic;font-display:block}
+@font-face{font-family:'Great Vibes';src:url('/fonts/signature.woff2') format('woff2');font-weight:400;font-display:block}
+html,body{margin:0;background:#111419;color:#d4d4d8}html{height:100%}body{min-height:100vh;background-size:cover;background-position:center}

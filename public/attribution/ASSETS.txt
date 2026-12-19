@@ -1,0 +1,3 @@
+# Manifest original assets
+Midnight Pass: original Manifest vector illustration, MIT licensed under the project LICENSE. No supplied private media is included in the public build.
+Shortcut marks: individual sources and licenses in shortcut-icon-sources.json. License notices in ../licenses/. Brands are used for service identification only.

@@ -1,0 +1,97 @@
+{
+  "profile": "public",
+  "version": "1.3.0",
+  "startup": {
+    "url": "chrome-extension://hlnefgidbmdcifoijkdlnofphjdfdhch/index.html",
+    "wallpaper": "/wallpapers/midnight-pass.svg",
+    "fontReady": true,
+    "footer": "Your browser. Your identity.MANIFEST / V1.3.0",
+    "noSkip": true
+  },
+  "footerText": "Your browser. Your identity.MANIFEST / V1.3.0",
+  "accentAfter": "#FF4141",
+  "themeCheck": [
+    {
+      "name": "Manifest Platinum",
+      "src": "chrome-extension://hlnefgidbmdcifoijkdlnofphjdfdhch/theme-previews/platinum.webp",
+      "decoded": true,
+      "w": 480,
+      "h": 192,
+      "hasBtn": true
+    },
+    {
+      "name": "Manifest Acid Racing",
+      "src": "chrome-extension://hlnefgidbmdcifoijkdlnofphjdfdhch/theme-previews/acid-racing.webp",
+      "decoded": true,
+      "w": 480,
+      "h": 192,
+      "hasBtn": true
+    },
+    {
+      "name": "Manifest Crimson",
+      "src": "chrome-extension://hlnefgidbmdcifoijkdlnofphjdfdhch/theme-previews/redline.webp",
+      "decoded": true,
+      "w": 480,
+      "h": 192,
+      "hasBtn": true
+    },
+    {
+      "name": "Manifest Electric Blue",
+      "src": "chrome-extension://hlnefgidbmdcifoijkdlnofphjdfdhch/theme-previews/electric-blue.webp",
+      "decoded": true,
+      "w": 480,
+      "h": 192,
+      "hasBtn": true
+    },
+    {
+      "name": "Manifest Amber GT",
+      "src": "chrome-extension://hlnefgidbmdcifoijkdlnofphjdfdhch/theme-previews/amber-gt.webp",
+      "decoded": true,
+      "w": 480,
+      "h": 192,
+      "hasBtn": true
+    },
+    {
+      "name": "Manifest Ultraviolet",
+      "src": "chrome-extension://hlnefgidbmdcifoijkdlnofphjdfdhch/theme-previews/ultraviolet.webp",
+      "decoded": true,
+      "w": 480,
+      "h": 192,
+      "hasBtn": true
+    }
+  ],
+  "themes": [
+    {
+      "folder": "acid-racing",
+      "accepted": true,
+      "error": null
+    },
+    {
+      "folder": "amber-gt",
+      "accepted": true,
+      "error": null
+    },
+    {
+      "folder": "electric-blue",
+      "accepted": true,
+      "error": null
+    },
+    {
+      "folder": "platinum",
+      "accepted": true,
+      "error": null
+    },
+    {
+      "folder": "redline",
+      "accepted": true,
+      "error": null
+    },
+    {
+      "folder": "ultraviolet",
+      "accepted": true,
+      "error": null
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

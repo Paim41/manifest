@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm run build:website",
+  "outputDirectory": "dist-website",
+  "installCommand": "npm ci",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/demo", "destination": "/index.html" },
+    { "source": "/demo/(.*)", "destination": "/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

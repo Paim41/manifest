@@ -1,0 +1,22 @@
+node_modules/
+dist/
+dist-website/
+release/
+/4KWallpaper/
+/4KWallpaperLive/
+/docs/wallpaper-inventory/previews/
+/dist-public/
+/private-icons/
+/.env
+/.env.*
+*.log
+/qa-profiles/
+/settings-backup*.json
+/companion-themes/*/Cached Theme.pak
+**/Cached Theme.pak
+/Manifest-Companion-Themes-*/
+/Manifest-Companion-Themes-*.zip
+/docs/wallpaper-inventory/catalogue.json
+/docs/v1.2.1-personal-qa.json
+/docs/v1.3.0-personal-qa.json
+/ThemeTextures/

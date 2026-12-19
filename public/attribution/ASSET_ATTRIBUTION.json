@@ -1,0 +1,13 @@
+{
+  "wallpapers": {
+    "static": 1,
+    "live": 0,
+    "default": "Midnight Pass",
+    "license": "MIT original Manifest artwork"
+  },
+  "icons": {
+    "count": 82,
+    "individualNotices": "shortcut-icon-sources.json",
+    "licenses": "../licenses/"
+  }
+}

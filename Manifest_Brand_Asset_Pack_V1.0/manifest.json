@@ -1,0 +1,263 @@
+{
+  "name": "Manifest Brand Asset Pack",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "CODEX_INTEGRATION.md",
+      "bytes": 1337,
+      "sha256": "92744c5a003548c42443071f12e7753a38b8e547df2906555346489457017e2c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 909,
+      "sha256": "82e28855144f4b0e807bfc603e27a0cfdec519501566fd24c15fa4ea8accccef"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 1047,
+      "sha256": "360cb9cb944432cbc5a2d530463042adf568ed5fa0494be07e4db90f0bfc2238"
+    },
+    {
+      "path": "guidelines.md",
+      "bytes": 1087,
+      "sha256": "77068c25d4ec5d8dc9f0a53da61d3f3c3d98e1a88ec1beb177c27b543235281e"
+    },
+    {
+      "path": "icons/README.txt",
+      "bytes": 276,
+      "sha256": "bf7f0ba07887889bb579904fc30ee8dc12fb1c9704a170888f8a14e3e8a9748b"
+    },
+    {
+      "path": "icons/favicon.ico",
+      "bytes": 39081,
+      "sha256": "e87e3f66d577fc30ae5d07f64308e3570712d114cd8232997a69908e3619414f"
+    },
+    {
+      "path": "icons/icon-1024.png",
+      "bytes": 106938,
+      "sha256": "3b15280d3a50289223946b903d67d5d9fc35b67f533de35aa070b32671a5a5e9",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "icons/icon-128.png",
+      "bytes": 8780,
+      "sha256": "45655870546c754414651b3138c9930a33fbd454538963b46f03d81705705ede",
+      "dimensions": [
+        128,
+        128
+      ]
+    },
+    {
+      "path": "icons/icon-16.png",
+      "bytes": 781,
+      "sha256": "77d9881dcf8264398c5d216c63cfcee1cd4a84c709fc111c41001f772fb34540",
+      "dimensions": [
+        16,
+        16
+      ]
+    },
+    {
+      "path": "icons/icon-256.png",
+      "bytes": 20490,
+      "sha256": "4641b18772b3415a44923e1a1a809bda0d4d4eb305ae1aab3e0649bbced1ced0",
+      "dimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "icons/icon-32.png",
+      "bytes": 1876,
+      "sha256": "d71d39528c0f91225c554e22873efc42b4aaf3a2f89e0c62e1cf1995621154ef",
+      "dimensions": [
+        32,
+        32
+      ]
+    },
+    {
+      "path": "icons/icon-48.png",
+      "bytes": 2957,
+      "sha256": "f2ac18e295ad18bf2245e01476903b2190e164981e84c98e13386b21ae5f48bb",
+      "dimensions": [
+        48,
+        48
+      ]
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 50549,
+      "sha256": "b3131db66c009df629236f049967ee6769eb8d3937e428d9f1f5c97b5f25bd73",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "palette.json",
+      "bytes": 373,
+      "sha256": "e49be0dd960b85b85b871be8e18eef2e95891bf46c0b4e7f285ff804af055bea"
+    },
+    {
+      "path": "previews/Manifest_Animation_Lab.html",
+      "bytes": 172424,
+      "sha256": "0c01da5b9066ba7d804c1bc344cad7bae63f4065da719e3d2d8c4e863b11f247"
+    },
+    {
+      "path": "previews/Manifest_Icon_Comparison.png",
+      "bytes": 102614,
+      "sha256": "37d73c67df59faca886ddddc17eecda1e57ab162ec4d1aa599dd75fa0b8b804c",
+      "dimensions": [
+        1120,
+        830
+      ]
+    },
+    {
+      "path": "previews/Manifest_Platinum_Silver_Preview.jpg",
+      "bytes": 63754,
+      "sha256": "93499b6dd52b7b6ccac79de5e449bea4e7971795cc5f490f11177af5d36ff0f5",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "previews/Manifest_Reverse_White_Preview.jpg",
+      "bytes": 15707,
+      "sha256": "876718b93d4d2e2ab213e91cd13546ebdbd4965ad301e4946c2eaaea3d8c24a2",
+      "dimensions": [
+        627,
+        627
+      ]
+    },
+    {
+      "path": "references/original-wordmark.png",
+      "bytes": 651038,
+      "sha256": "6181148075a589ff7795223f3798e019ade99f8bc476d847d7f97eb2019b7190",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "references/symbol-exploration.png",
+      "bytes": 683212,
+      "sha256": "a21d8b404e8050270597c3f9b1989346d028ac67be7afa583ed414910a9a2da6",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "symbols/Manifest_Symbol_Black.png",
+      "bytes": 78324,
+      "sha256": "d02de7e6a6601d0b476cdd344454c7280ef71da4de919ce83ed2f985c9fa2fbd",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "symbols/Manifest_Symbol_Platinum_Silver.png",
+      "bytes": 79452,
+      "sha256": "0df71f8039f4f6084e6e71cd1ac4609684d7a8a7ab81a2463b104fc1c752a9e3",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "symbols/Manifest_Symbol_White.png",
+      "bytes": 79301,
+      "sha256": "46eea5712837218c9c20718947e16df72ddca6075c0dfbca1489a7e1a5cc7e61",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "vector-motion/README.md",
+      "bytes": 1233,
+      "sha256": "235f206e9a25779750d86edcb749fea04e0c32ff8b1ba69b8f145d4f089d9d71"
+    },
+    {
+      "path": "vector-motion/manifest-motion.css",
+      "bytes": 1635,
+      "sha256": "04f4a808a28809d4267c4e3361ec6c57b2a7085f3fb66bb2c08df218f875c3e8"
+    },
+    {
+      "path": "vector-motion/preview.html",
+      "bytes": 15991,
+      "sha256": "4ed40c1b1d6467718304497a38ef6f916fdbe11920fb842125fb8e90a41249b0"
+    },
+    {
+      "path": "vector-motion/symbol-adaptive.svg",
+      "bytes": 4924,
+      "sha256": "297be75f2bc74592fa85c4e5a0b59569514affe696e194d18d29d6a91c0bc28f"
+    },
+    {
+      "path": "vector-motion/symbol-black.svg",
+      "bytes": 4919,
+      "sha256": "62c53266792206d47ede58ed25f3c97e239601f691eaf0c76b26886b3bdea86e"
+    },
+    {
+      "path": "vector-motion/symbol-platinum.svg",
+      "bytes": 4919,
+      "sha256": "0a7008402603cecf1db0062b11d09955a52d0f9db4729231a175c0048f64c62a"
+    },
+    {
+      "path": "vector-motion/symbol-white.svg",
+      "bytes": 4919,
+      "sha256": "ac014b32410af9b8aac1b4e031e9c66951923e6903b065ef4b896d88dcc659e4"
+    },
+    {
+      "path": "vector-motion/wordmark-adaptive.svg",
+      "bytes": 7992,
+      "sha256": "9e49e76504d8f89d5083f742d7d40ae1833d54c7f98555f7052da8ccb08e773c"
+    },
+    {
+      "path": "vector-motion/wordmark-black.svg",
+      "bytes": 7987,
+      "sha256": "eacb664cf598e1db11482ce4ef2bedd6964f6797b66af25ca6fb039f55d4a46b"
+    },
+    {
+      "path": "vector-motion/wordmark-platinum.svg",
+      "bytes": 7987,
+      "sha256": "ba03a706fae852269852b3fa51c9dd1fd42a047efafc08f8ccea347403ab194d"
+    },
+    {
+      "path": "vector-motion/wordmark-white.svg",
+      "bytes": 7987,
+      "sha256": "a282188f14cdf23d2e3c1282b479cba3dd6261314499dd8ebddcd0c3fba268fe"
+    },
+    {
+      "path": "wordmarks/Manifest_Black.png",
+      "bytes": 134376,
+      "sha256": "71386c53b4fc0731d422764001248f6a765a6a87dbb1d09262e75219345fbc2e",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "wordmarks/Manifest_Platinum_Silver.png",
+      "bytes": 62110,
+      "sha256": "61e45c1b2afb1381e20bcdb773a9044cff7dae4232453620e79bf3fb6bf1dc13",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "wordmarks/Manifest_Reverse_White.png",
+      "bytes": 61995,
+      "sha256": "5a847e854b4206624e5ebccfc09d2a3c281d8e1447fbbf479bf36f093ba0935d",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}

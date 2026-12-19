@@ -1,0 +1,16 @@
+/* Manifest motion: opt-in, one-shot, no dependencies */
+.manifest-brand { color: #D4D4D8; display: grid; place-items: center; position: relative; }
+.manifest-brand svg { display:block; width:100%; height:auto; }
+.manifest-brand .brand-word { width:min(70%, 420px); grid-area:1/1; }
+.manifest-brand .brand-symbol { width:min(25%, 110px); grid-area:1/1; display:none; }
+.manifest-fluid .brand-word { animation: manifest-reveal 1.3s cubic-bezier(.22,1,.36,1) both; }
+.manifest-transition .brand-symbol { display:block; animation: manifest-symbol 1.8s ease-in-out both; }
+.manifest-transition .brand-word { animation: manifest-word 1.8s ease-in-out both; }
+.manifest-cinematic .brand-word { animation: manifest-fade .9s cubic-bezier(.22,1,.36,1) both; }
+@keyframes manifest-reveal { from {clip-path:inset(0 100% 0 0);opacity:.4} to {clip-path:inset(0);opacity:1} }
+@keyframes manifest-symbol { 0% {opacity:0;transform:scale(.94)} 20%,40% {opacity:1;transform:scale(1)} 65%,100% {opacity:0;transform:scale(.96);visibility:hidden} }
+@keyframes manifest-word { 0%,40% {opacity:0;transform:scale(.985)} 85%,100% {opacity:1;transform:scale(1)} }
+@keyframes manifest-fade { from {opacity:0;transform:translateY(5px) scale(.985)} to {opacity:1;transform:none} }
+.manifest-brand[data-motion="off"] .brand-word { animation:none;opacity:1;transform:none;clip-path:none; }
+.manifest-brand[data-motion="off"] .brand-symbol { display:none;animation:none; }
+@media (prefers-reduced-motion:reduce) { .manifest-brand .brand-word { animation:none;opacity:1;transform:none;clip-path:none; } .manifest-brand .brand-symbol { display:none;animation:none; } }

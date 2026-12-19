@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "version": "1.3.0",
+  "name": "Manifest Platinum",
+  "description": "Manifest V1.3.0 textured companion theme (Manifest Platinum)",
+  "theme": {
+    "colors": {
+      "frame": [
+        9,
+        9,
+        9
+      ],
+      "frame_inactive": [
+        17,
+        17,
+        17
+      ],
+      "toolbar": [
+        42,
+        42,
+        42
+      ],
+      "tab_text": [
+        212,
+        212,
+        216
+      ],
+      "tab_background_text": [
+        212,
+        212,
+        216
+      ],
+      "bookmark_text": [
+        225,
+        225,
+        228
+      ],
+      "toolbar_button_icon": [
+        212,
+        212,
+        216
+      ],
+      "ntp_background": [
+        9,
+        9,
+        9
+      ],
+      "ntp_text": [
+        212,
+        212,
+        216
+      ],
+      "ntp_link": [
+        212,
+        212,
+        216
+      ]
+    },
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame-inactive.png",
+      "theme_toolbar": "images/toolbar.png",
+      "theme_tab_background": "images/tab-background.png"
+    },
+    "tiling": {
+      "theme_frame": "repeat-x",
+      "theme_frame_inactive": "repeat-x",
+      "theme_toolbar": "repeat",
+      "theme_tab_background": "repeat-x"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "originalBrand": {
+    "source": "Manifest_Brand_Asset_Pack_V1.0",
+    "status": "approved; unchanged"
+  },
+  "wallpapers": {
+    "personal": {
+      "static": 10,
+      "live": 6,
+      "default": "Obsidian Ribbon (4K (3).png)",
+      "inventory": "docs/wallpaper-inventory/catalogue.json",
+      "redistribution": "unverified, personal only"
+    },
+    "public": {
+      "static": 1,
+      "live": 0,
+      "default": "Midnight Pass",
+      "license": "MIT original Manifest artwork",
+      "source": "public/wallpapers/midnight-pass.svg",
+      "creator": "Manifest / @paim41",
+      "designViewport": "1920x1080 scalable vector",
+      "bytes": 1376
+    },
+    "privateThumbnails": 10,
+    "privatePosters": 6,
+    "legacyGalleryRemoved": 6
+  },
+  "shortcutIcons": {
+    "sources": [
+      "Font Awesome Free 6.7.2 / 7.2.0 (CC BY 4.0)",
+      "Devicon v2.17.0 (MIT)",
+      "Tabler Icons v3.35.0 (MIT)",
+      "LobeHub static SVG 1.107.0 (MIT)",
+      "Wikimedia Commons individually reviewed public-domain logo artwork"
+    ],
+    "catalogueTotal": 90,
+    "bundledMappings": 82,
+    "uniqueSVGs": 81,
+    "fallbacks": 8,
+    "sourceManifest": "docs/shortcut-icon-sources.json",
+    "audit": "docs/shortcut-icon-audit.json",
+    "licenses": "public/licenses",
+    "trademark": "Brand marks identify their respective sites only; no endorsement implied. Fixed presentation colors, no accent tint.",
+    "fallback": "Public: text monograms, uploaded custom icons or explicitly authorized Chrome cached favicons. Personal: eight official website-declared favicons stored in private-icons/catalog.json; rights unverified for redistribution. All 90 personal entries decoded in installed QA.",
+    "personalOnlyFavicons": 8,
+    "publicFallbacks": 8,
+    "personalFallbacks": 0,
+    "publicSources": "public/attribution/shortcut-icon-sources.json"
+  },
+  "fonts": {
+    "sources": [
+      "Barlow",
+      "Barlow Condensed",
+      "Great Vibes",
+      "JetBrains Mono"
+    ],
+    "license": "OFL",
+    "notices": "public/licenses"
+  },
+  "external": {
+    "weather": "Open-Meteo CC BY 4.0; non-commercial free API",
+    "city": "GeoNames via Open-Meteo",
+    "wallpaperDiscovery": "MotionBGs; manual independent download"
+  },
+  "remoteMedia": {
+    "status": "No remote asset URLs are enabled; suitable rights and source files are required."
+  },
+  "companionThemeTextures": {
+    "source": "ThemeTextures/",
+    "provider": "Owner-provided PNG artwork (6 files, 1672x941 RGB, 14,053,629 bytes total)",
+    "derivatives": {
+      "nativeChromePngs": "companion-themes/*/images/{frame,frame-inactive,toolbar,tab-background}.png (24 optimized PNGs, 525,954 bytes total)",
+      "dashboardPreviews": "public/theme-previews/*.webp (6 WebP previews, 73,306 bytes total)"
+    },
+    "redistribution": "Owner-provided; confirm public redistribution license before publishing GitHub release"
+  }
+}

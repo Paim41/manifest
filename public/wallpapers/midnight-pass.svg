@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+ <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b111a"/><stop offset=".65" stop-color="#202c38"/><stop offset="1" stop-color="#10151c"/></linearGradient><linearGradient id="ridge" x2=".4" y2="1"><stop stop-color="#273440"/><stop offset="1" stop-color="#10151b"/></linearGradient><linearGradient id="road" x2="0" y2="1"><stop stop-color="#333b43"/><stop offset="1" stop-color="#101317"/></linearGradient><radialGradient id="haze"><stop stop-color="#8c9eab" stop-opacity=".35"/><stop offset="1" stop-color="#19232d" stop-opacity="0"/></radialGradient></defs>
+ <path fill="url(#sky)" d="M0 0H1920V1080H0Z"/><ellipse cx="1125" cy="447" rx="710" ry="390" fill="url(#haze)"/>
+ <path fill="#1b2732" d="M0 520 180 415 342 492 550 365 760 500 970 400 1130 510 1360 340 1530 458 1690 380 1920 490V1080H0Z"/>
+ <path fill="url(#ridge)" d="M0 590 240 442 440 580 655 490 875 610 1130 508 1370 572 1580 438 1920 640V1080H0Z"/>
+ <path fill="#10171e" d="M0 635 265 580 490 700 720 608 935 705 1190 630 1430 735 1670 598 1920 670V1080H0Z"/>
+ <path fill="url(#road)" d="M980 624 1040 624 1450 1080H450Z"/><path fill="#83909a" opacity=".3" d="M1007 624h3l90 456H1087Z"/>
+ <path fill="#0a0e13" d="M0 795 328 753 510 857 450 1080H0zm1920 4-325-50-154 116 9 215h470Z"/>
+</svg>

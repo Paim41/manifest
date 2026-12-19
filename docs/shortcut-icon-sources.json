@@ -1,0 +1,633 @@
+{
+  "Facebook": {
+    "file": "/shortcut-icons/facebook.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/facebook.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0866FF",
+    "modification": "fixed presentation fill"
+  },
+  "Instagram": {
+    "file": "/shortcut-icons/instagram.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/instagram.svg",
+    "license": "CC-BY-4.0",
+    "color": "#E4405F",
+    "modification": "fixed presentation fill"
+  },
+  "Threads": {
+    "file": "/shortcut-icons/threads.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/threads.svg",
+    "license": "CC-BY-4.0",
+    "color": "#000000",
+    "modification": "fixed presentation fill"
+  },
+  "X": {
+    "file": "/shortcut-icons/x-twitter.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/x-twitter.svg",
+    "license": "CC-BY-4.0",
+    "color": "#000000",
+    "modification": "fixed presentation fill"
+  },
+  "TikTok": {
+    "file": "/shortcut-icons/tiktok.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/tiktok.svg",
+    "license": "CC-BY-4.0",
+    "color": "#000000",
+    "modification": "fixed presentation fill"
+  },
+  "Reddit": {
+    "file": "/shortcut-icons/reddit.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/reddit.svg",
+    "license": "CC-BY-4.0",
+    "color": "#FF4500",
+    "modification": "fixed presentation fill"
+  },
+  "Pinterest": {
+    "file": "/shortcut-icons/pinterest.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/pinterest.svg",
+    "license": "CC-BY-4.0",
+    "color": "#BD081C",
+    "modification": "fixed presentation fill"
+  },
+  "LinkedIn": {
+    "file": "/shortcut-icons/linkedin.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/linkedin.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0A66C2",
+    "modification": "fixed presentation fill"
+  },
+  "Snapchat": {
+    "file": "/shortcut-icons/snapchat.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/snapchat.svg",
+    "license": "CC-BY-4.0",
+    "color": "#FFFC00",
+    "modification": "fixed presentation fill"
+  },
+  "WhatsApp Web": {
+    "file": "/shortcut-icons/whatsapp.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/whatsapp.svg",
+    "license": "CC-BY-4.0",
+    "color": "#25D366",
+    "modification": "fixed presentation fill"
+  },
+  "Telegram Web": {
+    "file": "/shortcut-icons/telegram.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/telegram.svg",
+    "license": "CC-BY-4.0",
+    "color": "#26A5E4",
+    "modification": "fixed presentation fill"
+  },
+  "Discord": {
+    "file": "/shortcut-icons/discord.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/discord.svg",
+    "license": "CC-BY-4.0",
+    "color": "#5865F2",
+    "modification": "fixed presentation fill"
+  },
+  "Messenger": {
+    "file": "/shortcut-icons/facebook-messenger.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/facebook-messenger.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0866FF",
+    "modification": "fixed presentation fill"
+  },
+  "Slack": {
+    "file": "/shortcut-icons/slack.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/slack.svg",
+    "license": "CC-BY-4.0",
+    "color": "#611F69",
+    "modification": "fixed presentation fill"
+  },
+  "GitHub": {
+    "file": "/shortcut-icons/github.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/github.svg",
+    "license": "CC-BY-4.0",
+    "color": "#181717",
+    "modification": "fixed presentation fill"
+  },
+  "GitLab": {
+    "file": "/shortcut-icons/gitlab.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/gitlab.svg",
+    "license": "CC-BY-4.0",
+    "color": "#FC6D26",
+    "modification": "fixed presentation fill"
+  },
+  "Bitbucket": {
+    "file": "/shortcut-icons/bitbucket.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/bitbucket.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0052CC",
+    "modification": "fixed presentation fill"
+  },
+  "Stack Overflow": {
+    "file": "/shortcut-icons/stack-overflow.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/stack-overflow.svg",
+    "license": "CC-BY-4.0",
+    "color": "#F58025",
+    "modification": "fixed presentation fill"
+  },
+  "CodePen": {
+    "file": "/shortcut-icons/codepen.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/codepen.svg",
+    "license": "CC-BY-4.0",
+    "color": "#000000",
+    "modification": "fixed presentation fill"
+  },
+  "npm": {
+    "file": "/shortcut-icons/npm.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/npm.svg",
+    "license": "CC-BY-4.0",
+    "color": "#CB3837",
+    "modification": "fixed presentation fill"
+  },
+  "Google Drive": {
+    "file": "/shortcut-icons/google-drive.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/google-drive.svg",
+    "license": "CC-BY-4.0",
+    "color": "#4285F4",
+    "modification": "fixed presentation fill"
+  },
+  "Dropbox": {
+    "file": "/shortcut-icons/dropbox.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/dropbox.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0061FF",
+    "modification": "fixed presentation fill"
+  },
+  "Trello": {
+    "file": "/shortcut-icons/trello.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/trello.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0052CC",
+    "modification": "fixed presentation fill"
+  },
+  "Figma": {
+    "file": "/shortcut-icons/figma.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/figma.svg",
+    "license": "CC-BY-4.0",
+    "color": "#F24E1E",
+    "modification": "fixed presentation fill"
+  },
+  "YouTube": {
+    "file": "/shortcut-icons/youtube.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/youtube.svg",
+    "license": "CC-BY-4.0",
+    "color": "#FF0000",
+    "modification": "fixed presentation fill"
+  },
+  "YouTube Music": {
+    "file": "/shortcut-icons/youtube.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/youtube.svg",
+    "license": "CC-BY-4.0",
+    "color": "#FF0000",
+    "modification": "fixed presentation fill"
+  },
+  "Spotify": {
+    "file": "/shortcut-icons/spotify.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/spotify.svg",
+    "license": "CC-BY-4.0",
+    "color": "#1ED760",
+    "modification": "fixed presentation fill"
+  },
+  "Twitch": {
+    "file": "/shortcut-icons/twitch.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/twitch.svg",
+    "license": "CC-BY-4.0",
+    "color": "#9146FF",
+    "modification": "fixed presentation fill"
+  },
+  "Bilibili": {
+    "file": "/shortcut-icons/bilibili.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/bilibili.svg",
+    "license": "CC-BY-4.0",
+    "color": "#00A1D6",
+    "modification": "fixed presentation fill"
+  },
+  "Steam": {
+    "file": "/shortcut-icons/steam.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/steam.svg",
+    "license": "CC-BY-4.0",
+    "color": "#000000",
+    "modification": "fixed presentation fill"
+  },
+  "Xbox": {
+    "file": "/shortcut-icons/xbox.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/xbox.svg",
+    "license": "CC-BY-4.0",
+    "color": "#107C10",
+    "modification": "fixed presentation fill"
+  },
+  "PlayStation": {
+    "file": "/shortcut-icons/playstation.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/playstation.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0070D1",
+    "modification": "fixed presentation fill"
+  },
+  "Amazon": {
+    "file": "/shortcut-icons/amazon.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/amazon.svg",
+    "license": "CC-BY-4.0",
+    "color": "#FF9900",
+    "modification": "fixed presentation fill"
+  },
+  "eBay": {
+    "file": "/shortcut-icons/ebay.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/ebay.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0064D2",
+    "modification": "fixed presentation fill"
+  },
+  "Cloudflare": {
+    "file": "/shortcut-icons/cloudflare.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/cloudflare.svg",
+    "license": "CC-BY-4.0",
+    "color": "#F38020",
+    "modification": "fixed presentation fill"
+  },
+  "Wikipedia": {
+    "file": "/shortcut-icons/wikipedia-w.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/wikipedia-w.svg",
+    "license": "CC-BY-4.0",
+    "color": "#000000",
+    "modification": "fixed presentation fill"
+  },
+  "freeCodeCamp": {
+    "file": "/shortcut-icons/free-code-camp.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.7.2/svgs/brands/free-code-camp.svg",
+    "license": "CC-BY-4.0",
+    "color": "#0A0A23",
+    "modification": "fixed presentation fill"
+  },
+  "Zoom": {
+    "file": "/shortcut-icons/fa7-zoom.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.2.0/svgs/brands/zoom.svg",
+    "license": "CC-BY-4.0",
+    "library": "Font Awesome Free 7.2.0",
+    "color": "#0B5CFF",
+    "modification": "fixed presentation fill"
+  },
+  "CodeSandbox": {
+    "file": "/shortcut-icons/tab-codesandbox.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-codesandbox.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#151515",
+    "modification": "fixed presentation stroke"
+  },
+  "Replit": {
+    "file": "/shortcut-icons/dev-replit.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/replit/replit-original.svg",
+    "license": "MIT",
+    "library": "Devicon v2.17.0",
+    "color": "#F26207",
+    "modification": "none"
+  },
+  "Vercel": {
+    "file": "/shortcut-icons/dev-vercel.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/vercel/vercel-original.svg",
+    "license": "MIT",
+    "library": "Devicon v2.17.0",
+    "color": "#000000",
+    "modification": "none"
+  },
+  "Netlify": {
+    "file": "/shortcut-icons/dev-netlify.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/netlify/netlify-original.svg",
+    "license": "MIT",
+    "library": "Devicon v2.17.0",
+    "color": "#00AD9F",
+    "modification": "none"
+  },
+  "Supabase": {
+    "file": "/shortcut-icons/dev-supabase.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/supabase/supabase-original.svg",
+    "license": "MIT",
+    "library": "Devicon v2.17.0",
+    "color": "#3FCF8E",
+    "modification": "none"
+  },
+  "Firebase": {
+    "file": "/shortcut-icons/dev-firebase.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/firebase/firebase-original.svg",
+    "license": "MIT",
+    "library": "Devicon v2.17.0",
+    "color": "#DD2C00",
+    "modification": "none"
+  },
+  "ChatGPT": {
+    "file": "/shortcut-icons/fa7-openai.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.2.0/svgs/brands/openai.svg",
+    "license": "CC-BY-4.0",
+    "library": "Font Awesome Free 7.2.0",
+    "color": "#000000",
+    "modification": "fixed presentation fill"
+  },
+  "Gmail": {
+    "file": "/shortcut-icons/tab-gmail.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-gmail.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#EA4335",
+    "modification": "fixed presentation stroke"
+  },
+  "Microsoft 365": {
+    "file": "/shortcut-icons/tab-office.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-office.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#0078D4",
+    "modification": "fixed presentation stroke"
+  },
+  "Notion": {
+    "file": "/shortcut-icons/dev-notion.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/notion/notion-original.svg",
+    "license": "MIT",
+    "library": "Devicon v2.17.0",
+    "color": "#000000",
+    "modification": "none"
+  },
+  "Canva": {
+    "file": "/shortcut-icons/dev-canva.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/canva/canva-original.svg",
+    "license": "MIT",
+    "library": "Devicon v2.17.0",
+    "color": "#00C4CC",
+    "modification": "none"
+  },
+  "OneDrive": {
+    "file": "/shortcut-icons/tab-onedrive.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-onedrive.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#0078D4",
+    "modification": "fixed presentation stroke"
+  },
+  "Netflix": {
+    "file": "/shortcut-icons/tab-netflix.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-netflix.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#E50914",
+    "modification": "fixed presentation stroke"
+  },
+  "Google Scholar": {
+    "file": "/shortcut-icons/fa7-google-scholar.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.2.0/svgs/brands/google-scholar.svg",
+    "license": "CC-BY-4.0",
+    "library": "Font Awesome Free 7.2.0",
+    "color": "#4285F4",
+    "modification": "fixed presentation fill"
+  },
+  "Shopee": {
+    "file": "/shortcut-icons/tab-shopee.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-shopee.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#EE4D2D",
+    "modification": "fixed presentation stroke"
+  },
+  "Google Maps": {
+    "file": "/shortcut-icons/tab-google-maps.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-google-maps.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#4285F4",
+    "modification": "fixed presentation stroke"
+  },
+  "Google Photos": {
+    "file": "/shortcut-icons/tab-google-photos.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-google-photos.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#4285F4",
+    "modification": "fixed presentation stroke"
+  },
+  "Speedtest": {
+    "file": "/shortcut-icons/tab-speedtest.svg",
+    "source": "https://raw.githubusercontent.com/tabler/tabler-icons/v3.35.0/icons/outline/brand-speedtest.svg",
+    "license": "MIT",
+    "library": "Tabler Icons v3.35.0",
+    "color": "#141526",
+    "modification": "fixed presentation stroke"
+  },
+  "Claude": {
+    "file": "/shortcut-icons/lobe-claude-color.svg",
+    "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg",
+    "license": "MIT",
+    "library": "LobeHub Icons static SVG",
+    "modification": "none"
+  },
+  "Gemini": {
+    "file": "/shortcut-icons/lobe-gemini-color.svg",
+    "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg",
+    "license": "MIT",
+    "library": "LobeHub Icons static SVG",
+    "modification": "none"
+  },
+  "Perplexity": {
+    "file": "/shortcut-icons/lobe-perplexity-color.svg",
+    "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/perplexity-color.svg",
+    "license": "MIT",
+    "library": "LobeHub Icons static SVG",
+    "modification": "none"
+  },
+  "DeepSeek": {
+    "file": "/shortcut-icons/lobe-deepseek-color.svg",
+    "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/deepseek-color.svg",
+    "license": "MIT",
+    "library": "LobeHub Icons static SVG",
+    "modification": "none"
+  },
+  "Grok": {
+    "file": "/shortcut-icons/lobe-grok.svg",
+    "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/grok.svg",
+    "license": "MIT",
+    "library": "LobeHub Icons static SVG",
+    "modification": "fixed monochrome presentation"
+  },
+  "Hugging Face": {
+    "file": "/shortcut-icons/lobe-huggingface-color.svg",
+    "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/huggingface-color.svg",
+    "license": "MIT",
+    "library": "LobeHub Icons static SVG",
+    "modification": "none"
+  },
+  "Microsoft Copilot": {
+    "file": "/shortcut-icons/lobe-copilot-color.svg",
+    "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/copilot-color.svg",
+    "license": "MIT",
+    "library": "LobeHub Icons static SVG",
+    "modification": "none"
+  },
+  "Google Meet": {
+    "file": "/shortcut-icons/commons-google-meet.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Meet_icon_%282020%29.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Google_Meet_icon_%282020%29.svg",
+    "author": "Google",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Google Docs": {
+    "file": "/shortcut-icons/commons-google-docs.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Google_Docs_2020_Logo.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Google_Docs_2020_Logo.svg",
+    "author": "Google",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Google Sheets": {
+    "file": "/shortcut-icons/commons-google-sheets.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Google_Sheets_2020_Logo.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Google_Sheets_2020_Logo.svg",
+    "author": "Google",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Google Calendar": {
+    "file": "/shortcut-icons/commons-google-calendar.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Google_Calendar_icon_%282026%29.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Google_Calendar_icon_%282026%29.svg",
+    "author": "Google",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "MDN Web Docs": {
+    "file": "/shortcut-icons/commons-mdn-web-docs.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/MDN_Web_Docs_logo.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:MDN_Web_Docs_logo.svg",
+    "author": "Mozilla Foundation / Luc Doucedame",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Quizlet": {
+    "file": "/shortcut-icons/commons-quizlet.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Quizlet_Logo_2021.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Quizlet_Logo_2021.svg",
+    "author": "Quizlet Inc.",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Microsoft Teams": {
+    "file": "/shortcut-icons/commons-microsoft-teams.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/07/Microsoft_Office_Teams_%282025%E2%80%93present%29.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_Teams_%282025%E2%80%93present%29.svg",
+    "author": "Microsoft",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Google Keep": {
+    "file": "/shortcut-icons/commons-google-keep.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Google_Keep_2020_Logo.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Google_Keep_2020_Logo.svg",
+    "author": "Google",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Google Classroom": {
+    "file": "/shortcut-icons/commons-google-classroom.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/Google_Classroom_Logo.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Google_Classroom_Logo.svg",
+    "author": "Google",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Google Translate": {
+    "file": "/shortcut-icons/commons-google-translate.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Google_Translate_logo.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Google_Translate_logo.svg",
+    "author": "Google Inc.",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Lazada": {
+    "file": "/shortcut-icons/commons-lazada.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Lazada_%282019%29.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Lazada_%282019%29.svg",
+    "author": "Laz Group",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "AliExpress": {
+    "file": "/shortcut-icons/commons-aliexpress.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/AliExpress_2024.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:AliExpress_2024.svg",
+    "author": "AliExpress",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Fast.com": {
+    "file": "/shortcut-icons/commons-fast-com.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Fast.com_logo_vertical.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Fast.com_logo_vertical.svg",
+    "author": "Netflix",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "VirusTotal": {
+    "file": "/shortcut-icons/commons-virustotal.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b7/VirusTotal_logo.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:VirusTotal_logo.svg",
+    "author": "Unknown author; VirusTotal official source",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Prime Video": {
+    "file": "/shortcut-icons/commons-prime-video.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Prime_Video_logo_%282024%29.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Prime_Video_logo_%282024%29.svg",
+    "author": "Amazon.com, Inc.",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Crunchyroll": {
+    "file": "/shortcut-icons/commons-crunchyroll.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Crunchyroll_2024.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Crunchyroll_2024.svg",
+    "author": "Crunchyroll",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Udemy": {
+    "file": "/shortcut-icons/commons-udemy.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Udemy_logo.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Udemy_logo.svg",
+    "author": "Udemy",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Coursera": {
+    "file": "/shortcut-icons/commons-coursera.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Coursera-Logo_600x600.svg",
+    "author": "Lawrie Sisley Talansky / Coursera design team",
+    "license": "CC-BY-SA-4.0 (conservative: Commons structured data also lists this licence; file unmodified)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  },
+  "Outlook": {
+    "file": "/shortcut-icons/commons-outlook.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Outlook.com_icon_%282012-2019%29.svg",
+    "licensePage": "https://commons.wikimedia.org/wiki/File:Outlook.com_icon_%282012-2019%29.svg",
+    "author": "Microsoft Corporation",
+    "license": "Public domain (PD-textlogo/PD-shape as marked on source page)",
+    "library": "Wikimedia Commons",
+    "modification": "none"
+  }
+}

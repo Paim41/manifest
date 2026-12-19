@@ -1,0 +1,18 @@
+{
+  "brand": {
+    "black": "#000000",
+    "white": "#FFFFFF",
+    "carbon": "#090909",
+    "graphite": "#262626",
+    "metallicGrey": "#A1A1AA",
+    "platinumSilver": "#D4D4D8"
+  },
+  "accents": {
+    "metallicGrey": "#A1A1AA",
+    "acidLime": "#B6F51B",
+    "redline": "#FF4141",
+    "electricBlue": "#4285FF",
+    "amberGT": "#FFB326",
+    "ultraviolet": "#A875FF"
+  }
+}

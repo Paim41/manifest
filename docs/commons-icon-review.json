@@ -1,0 +1,137 @@
+{
+  "Google Meet": [],
+  "MDN Web Docs": [
+    {
+      "title": "File:MDN Web Docs logo.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/MDN_Web_Docs_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/svg+xml",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "MDN Web Docs / Mozilla Foundation / Luc Doucedame",
+      "index": 1
+    },
+    {
+      "title": "File:MDN Web Docs full logo.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/MDN_Web_Docs_full_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/svg+xml",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "MDN Web Docs / Mozilla Foundation / Luc Doucedame",
+      "index": 2
+    },
+    {
+      "title": "File:MDN Web Docs.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/MDN_Web_Docs.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/svg+xml",
+      "license": "MPL 1.1",
+      "licenseUrl": "https://www.mozilla.org/MPL/1.1/",
+      "artist": "Mozilla",
+      "index": 3
+    }
+  ],
+  "W3Schools": [],
+  "Google AI Studio": [],
+  "Microsoft Outlook": [],
+  "Microsoft Teams": [],
+  "Google Docs": [],
+  "Google Sheets": [],
+  "Google Calendar": [],
+  "Google Keep": [
+    {
+      "title": "File:Google Keep Logo 05.2026.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Google_Keep_Logo_05.2026.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/svg+xml",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "<a href=\"https://en.wikipedia.org/wiki/Google\" class=\"extiw\" title=\"w:Google\">Google</a>",
+      "index": 1
+    },
+    {
+      "title": "File:Google Keep 2020 Logo.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Google_Keep_2020_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/svg+xml",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "Google",
+      "index": 2
+    },
+    {
+      "title": "File:Google Keep icon (2015-2020).svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Google_Keep_icon_%282015-2020%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/svg+xml",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "Google LLC<br>SVG by <a href=\"//commons.wikimedia.org/wiki/User:CoreyVidal\" title=\"User:CoreyVidal\">CoreyVidal</a>",
+      "index": 3
+    },
+    {
+      "title": "File:Google Forms logo (2014-2020).svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Google_Forms_logo_%282014-2020%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/svg+xml",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "<a href=\"https://en.wikipedia.org/wiki/Google\" class=\"extiw\" title=\"w:Google\">Google</a>",
+      "index": 4
+    },
+    {
+      "title": "File:Google Plus icon (2012-2013).svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Google_Plus_icon_%282012-2013%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/svg+xml",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "<a href=\"https://en.wikipedia.org/wiki/en:Google\" class=\"extiw\" title=\"w:en:Google\"><span title=\"American multinational technology company, a subsidiary of Alphabet Inc.\">Google</span></a>",
+      "index": 5
+    }
+  ],
+  "Todoist": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Disney Plus": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Prime Video": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Crunchyroll": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Coursera": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Udemy": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "edX": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Khan Academy": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Quizlet": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Google Classroom": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Epic Games": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Roblox": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Lazada": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "AliExpress": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Google Translate": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Fast.com": {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "VirusTotal": {
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+}
