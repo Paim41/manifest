@@ -1,3 +1,6 @@
+
+<a name="top"></a>
+
 <div align="center">
 
 <a href="https://manifest.paim.my/"><img src="Manifest_Brand_Asset_Pack_V1.0/vector-motion/wordmark-platinum.svg" width="320" alt="manifest"></a>
@@ -69,38 +72,35 @@ Six textured finishes. Select a preview to explore the website's theme showcase.
 
 ## Installation
 
-<details open>
-<summary><b>01 — Install the new tab extension</b></summary>
+### 01 — Install the new tab extension
 
 1. Download and extract the public extension ZIP into a permanent folder.
 2. Open `chrome://extensions/` and enable **Developer mode**.
 3. Click **Load unpacked** and select the folder containing `manifest.json`.
 4. Open a new tab and complete personalization.
 
-</details>
-
-<details>
-<summary><b>02 — Install a companion theme (optional)</b></summary>
+### 02 — Install a companion theme (optional)
 
 1. Download and extract the companion themes ZIP.
 2. Open `chrome://extensions/` with Developer mode enabled.
 3. Click **Load unpacked** and select one individual theme folder containing `manifest.json`.
 4. Choose the corresponding dashboard accent separately in manifest settings.
 
-</details>
+### 03 — Restore Chrome's default appearance
 
-<details>
-<summary><b>03 — Restore Chrome's default appearance</b></summary>
+Open Chrome Settings → Appearance → Reset to default.
 
-Open Chrome Settings → Appearance → Reset to default. Disable or remove the new tab extension in Chrome's extension manager if you also want to restore the default new tab.
+Disable or remove the new tab extension in Chrome's extension manager if you also want to restore the default new tab.
 
-</details>
+> Keep installed unpacked folders on disk to ensure the extension and companion themes remain available.
 
-Keep installed unpacked folders on disk. See the [complete installation guide](docs/INSTALLATION.md).
+See the [complete installation guide](docs/INSTALLATION.md).
 
 ## Privacy
 
-Preferences and imported media are stored locally. The public package excludes private wallpaper collections, personal-only icons and personal build archives. Search and external services may require network access; local-first does not mean fully offline.
+Preferences and imported media are stored locally. The public package excludes private wallpaper collections, personal-only icons and personal build archives.
+
+Search and external services may require network access; local-first does not mean fully offline.
 
 [Privacy policy](docs/PRIVACY.md) · [Asset attribution](docs/assets/ASSET_ATTRIBUTION.json)
 
@@ -116,8 +116,7 @@ Preferences and imported media are stored locally. The public package excludes p
 
 </div>
 
-<details>
-<summary><b>Build from source</b></summary>
+### Build from source
 
 ```sh
 git clone https://github.com/Paim41/manifest.git
@@ -128,6 +127,8 @@ npm run build:public
 
 Load `dist-public/` through Chrome's extension manager.
 
+### Code quality
+
 ```sh
 npm run typecheck
 npm run lint
@@ -136,10 +137,7 @@ npm test
 
 See [package.json](package.json) for additional scripts.
 
-</details>
-
-<details>
-<summary><b>Repository structure</b></summary>
+### Repository structure
 
 ```text
 .
@@ -152,32 +150,31 @@ See [package.json](package.json) for additional scripts.
 └── website/                       # Legacy website source
 ```
 
-</details>
-
 ## FAQ
 
-<details>
-<summary>Does manifest require an account?</summary>
+**Does manifest require an account?**
 
 No dedicated manifest account is required. Preferences and imported media are stored locally.
 
-</details>
-<details>
-<summary>Does changing the dashboard accent change Chrome's native theme?</summary>
+**Does changing the dashboard accent change Chrome's native theme?**
 
 No. Install the desired companion theme separately through Chrome's extension manager.
 
-</details>
-<details>
-<summary>Where can I report an issue?</summary>
+**Where can I report an issue?**
 
 Use [GitHub Issues](https://github.com/Paim41/manifest/issues) and include the extension version, Chrome version and steps to reproduce. Avoid sharing private browser data.
 
-</details>
-
 ## Resources
 
-[Installation](docs/INSTALLATION.md) · [Changelog](CHANGELOG.md) · [QA report](docs/development/QA_REPORT.md) · [Third-party notices](docs/assets/THIRD_PARTY_NOTICES.md) · [License](LICENSE)
+| Resource | Description |
+| :--- | :--- |
+| [Installation guide](docs/INSTALLATION.md) | Complete setup instructions |
+| [Changelog](CHANGELOG.md) | Version history and improvements |
+| [Release notes](docs/releases/RELEASE_NOTES.md) | Release information |
+| [QA report](docs/development/QA_REPORT.md) | Quality assurance documentation |
+| [Privacy policy](docs/PRIVACY.md) | Local storage and privacy information |
+| [Third-party notices](docs/assets/THIRD_PARTY_NOTICES.md) | Third-party assets and acknowledgements |
+| [License](LICENSE) | MIT License |
 
 ---
 
@@ -189,6 +186,6 @@ Use [GitHub Issues](https://github.com/Paim41/manifest/issues) and include the e
 
 Designed & developed by [Paim](https://github.com/Paim41/)
 
-[Website](https://manifest.paim.my/) · [Releases](https://github.com/Paim41/manifest/releases) · [Back to top](#)
+[Website](https://manifest.paim.my/) · [Releases](https://github.com/Paim41/manifest/releases) · [↑ Back to top](#top)
 
 </div>
