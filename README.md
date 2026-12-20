@@ -1,120 +1,123 @@
 <div align="center">
 
-<img src="Manifest_Brand_Asset_Pack_V1.0/vector-motion/wordmark-platinum.svg" alt="manifest" width="280">
+<a href="https://manifest.paim.my/"><img src="Manifest_Brand_Asset_Pack_V1.0/vector-motion/wordmark-platinum.svg" width="320" alt="manifest"></a>
 
-# manifest
+### Your browser. Your identity.
 
-**Your browser. Your identity.**
+A personal Chrome new tab experience.<br>
+Tactical Minimalism × Motorsport Futurism.
 
-A customizable Chrome new tab experience inspired by tactical minimalism and motorsport futurism.
+[![Release](https://img.shields.io/github/v/release/Paim41/manifest?style=flat-square&label=release&color=D4D4D8&labelColor=262626)](https://github.com/Paim41/manifest/releases)
+[![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-D4D4D8?style=flat-square&labelColor=262626)](#installation)
+[![License](https://img.shields.io/badge/License-MIT-D4D4D8?style=flat-square&labelColor=262626)](LICENSE)
 
-[![Release](https://img.shields.io/badge/Release-v1.3.0-D4D4D8?style=flat-square&labelColor=262626)](https://github.com/Paim41/manifest/releases/tag/v1.3.0)
-[![Platform](https://img.shields.io/badge/Platform-Chrome-D4D4D8?style=flat-square&labelColor=262626)](#installation)
-[![Extension](https://img.shields.io/badge/Manifest-V3-D4D4D8?style=flat-square&labelColor=262626)](#technology-stack)
-[![Privacy](https://img.shields.io/badge/Privacy-Local--first-D4D4D8?style=flat-square&labelColor=262626)](#privacy)
+[![Website](https://img.shields.io/badge/EXPLORE%20MANIFEST-090909?style=for-the-badge&logo=googlechrome&logoColor=white)](https://manifest.paim.my/)
+[![Download](https://img.shields.io/badge/DOWNLOAD-D4D4D8?style=for-the-badge&logo=github&logoColor=090909)](#download)
 
-**[Download](#download) · [Features](#highlights) · [Themes](#browser-themes) · [Installation](#installation) · [Development](#development)**
-
-Designed & developed by Paim
+[Features](#features) · [Themes](#browser-themes) · [Installation](#installation) · [Development](#development) · [FAQ](#faq)
 
 </div>
 
 ---
 
-<div align="center">
-<img src="docs/public-v1.3.0-preview.png" alt="manifest Chrome dashboard" width="100%">
-</div>
+## Features
 
-## Overview
+Make the new tab your own, without a dedicated cloud account.
 
-**manifest** transforms Chrome's new tab page into a personal workspace with a minimal clock, quick-access shortcuts, immersive wallpapers and customizable visual preferences. Six optional companion themes extend its identity to the native browser frame.
+| | Experience | Details |
+| :---: | :--- | :--- |
+| 01 | **Personal dashboard** | Clock, date, greeting, search and quick-access shortcuts. |
+| 02 | **Wallpaper library** | Midnight Pass and your own imported static or live wallpapers. |
+| 03 | **Visual identity** | Six dashboard accents and optional native Chrome themes. |
+| 04 | **Signature motion** | Branded entrance with reduced-motion support. |
+| 05 | **Local-first** | Preferences and imported media stay in local browser storage. |
 
-## Highlights
-
-- **Personal dashboard** — clock, date, greeting, search and website shortcuts.
-- **Immersive wallpapers** — static and live media support with local personalization.
-- **Six visual identities** — coordinated dashboard accents and textured Chrome themes.
-- **Signature reveal** — a branded entrance animation with reduced-motion support.
-- **Local-first experience** — persistent preferences and imported media without a dedicated cloud account.
-
-## Interface & design
-
-Tactical Minimalism × Motorsport Futurism combines metallic typography, restrained glass surfaces and textured materials. The Platinum identity anchors the visual system.
-
-<div align="center">
-
-![Carbon](https://img.shields.io/badge/Carbon-090909-090909?style=flat-square&labelColor=262626)
-![Graphite](https://img.shields.io/badge/Graphite-262626-262626?style=flat-square&labelColor=262626)
-![Metallic](https://img.shields.io/badge/Metallic-A1A1AA-A1A1AA?style=flat-square&labelColor=262626)
-![Platinum](https://img.shields.io/badge/Platinum-D4D4D8-D4D4D8?style=flat-square&labelColor=262626)
-
-</div>
+Explore the interactive presentation on the [official website](https://manifest.paim.my/).
 
 ## Browser themes
 
-| Theme | Visual identity |
-| --- | --- |
-| **Platinum** | Brushed metal and monochrome detailing |
-| **Acid Racing** | Carbon fiber and racing green |
-| **Crimson** | Volcanic textures and red accents |
-| **Electric Blue** | Illuminated circuitry |
-| **Amber GT** | Industrial metal and amber racing accents |
-| **Ultraviolet** | Faceted crystals and violet highlights |
+Six textured finishes. Select a preview to explore the website's theme showcase.
 
-Dashboard accents and native Chrome themes are applied separately. Chrome supports one native theme at a time.
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://manifest.paim.my/#themes"><img src="public/theme-previews/platinum.webp" width="100%" alt="Platinum theme"></a><br><b>Platinum</b><br><sub>Brushed Metal · Monochrome</sub></td>
+<td width="50%" align="center"><a href="https://manifest.paim.my/#themes"><img src="public/theme-previews/acid-racing.webp" width="100%" alt="Acid Racing theme"></a><br><b>Acid Racing</b><br><sub>Carbon Fibre · Racing Green</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://manifest.paim.my/#themes"><img src="public/theme-previews/redline.webp" width="100%" alt="Crimson theme"></a><br><b>Crimson</b><br><sub>Volcanic Texture · Red</sub></td>
+<td align="center"><a href="https://manifest.paim.my/#themes"><img src="public/theme-previews/electric-blue.webp" width="100%" alt="Electric Blue theme"></a><br><b>Electric Blue</b><br><sub>Illuminated Circuitry · Blue</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://manifest.paim.my/#themes"><img src="public/theme-previews/amber-gt.webp" width="100%" alt="Amber GT theme"></a><br><b>Amber GT</b><br><sub>Industrial Metal · Amber</sub></td>
+<td align="center"><a href="https://manifest.paim.my/#themes"><img src="public/theme-previews/ultraviolet.webp" width="100%" alt="Ultraviolet theme"></a><br><b>Ultraviolet</b><br><sub>Faceted Crystals · Violet</sub></td>
+</tr>
+</table>
+
+> Native Chrome themes and dashboard accents are applied separately. Chrome supports one native theme at a time.
 
 ## Download
 
-<div align="center">
+**Release v1.3.0** · Available as an unpacked Chrome extension.
 
-[![Extension](https://img.shields.io/badge/Download-Public%20Extension-D4D4D8?style=flat-square&labelColor=262626)](https://github.com/Paim41/manifest/releases/download/v1.3.0/Manifest-v1.3.0-Public.zip)
-[![Themes](https://img.shields.io/badge/Download-Companion%20Themes-D4D4D8?style=flat-square&labelColor=262626)](https://github.com/Paim41/manifest/releases/download/v1.3.0/Manifest-Companion-Themes-v1.3.0.zip)
+| Package | Download |
+| :--- | :--- |
+| New Tab Extension | [Public extension ZIP](https://github.com/Paim41/manifest/releases/download/v1.3.0/Manifest-v1.3.0-Public.zip) |
+| Companion Themes | [Six Chrome themes ZIP](https://github.com/Paim41/manifest/releases/download/v1.3.0/Manifest-Companion-Themes-v1.3.0.zip) |
+| Integrity | [SHA-256 checksums](https://github.com/Paim41/manifest/releases/download/v1.3.0/CHECKSUMS.sha256) |
 
-[Release v1.3.0](https://github.com/Paim41/manifest/releases/tag/v1.3.0) · [SHA-256 checksums](https://github.com/Paim41/manifest/releases/download/v1.3.0/CHECKSUMS.sha256)
-
-</div>
+[Release notes](docs/releases/RELEASE_NOTES.md) · [All releases](https://github.com/Paim41/manifest/releases)
 
 ## Installation
 
-### Chrome extension
+<details open>
+<summary><b>01 — Install the new tab extension</b></summary>
 
 1. Download and extract the public extension ZIP into a permanent folder.
 2. Open `chrome://extensions/` and enable **Developer mode**.
-3. Select **Load unpacked** and choose the folder containing `manifest.json`.
+3. Click **Load unpacked** and select the folder containing `manifest.json`.
 4. Open a new tab and complete personalization.
 
-### Companion themes
+</details>
+
+<details>
+<summary><b>02 — Install a companion theme (optional)</b></summary>
 
 1. Download and extract the companion themes ZIP.
 2. Open `chrome://extensions/` with Developer mode enabled.
-3. Select **Load unpacked** and choose an individual theme folder.
-4. Select the corresponding dashboard accent separately in manifest settings.
+3. Click **Load unpacked** and select one individual theme folder containing `manifest.json`.
+4. Choose the corresponding dashboard accent separately in manifest settings.
 
-Keep installed unpacked folders on disk. To restore Chrome's default theme, use Chrome Settings → Appearance → Reset to default.
+</details>
 
-See the [installation guide](docs/INSTALLATION.md) for details.
+<details>
+<summary><b>03 — Restore Chrome's default appearance</b></summary>
 
-## Official website
+Open Chrome Settings → Appearance → Reset to default. Disable or remove the new tab extension in Chrome's extension manager if you also want to restore the default new tab.
 
-Production domain: `https://manifest.paim.my` (deployment pending).
+</details>
+
+Keep installed unpacked folders on disk. See the [complete installation guide](docs/INSTALLATION.md).
 
 ## Privacy
 
-Preferences and imported media are stored locally. The public release excludes private wallpaper collections, personal-only icons and personal build archives. Search and other external services may require network requests; local-first does not mean fully offline.
+Preferences and imported media are stored locally. The public package excludes private wallpaper collections, personal-only icons and personal build archives. Search and external services may require network access; local-first does not mean fully offline.
 
-See the [privacy policy](docs/PRIVACY.md).
-
-## Technology stack
-
-| Layer | Technology |
-| --- | --- |
-| Dashboard | TypeScript, CSS |
-| Browser integration | Chrome Extensions, Manifest V3 |
-| Persistence | Browser storage, IndexedDB |
-| Build & quality | Node.js, npm, ESLint, automated tests |
-| Distribution | GitHub Releases, GitHub Actions |
+[Privacy policy](docs/PRIVACY.md) · [Asset attribution](docs/assets/ASSET_ATTRIBUTION.json)
 
 ## Development
+
+<div align="center">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-262626?style=flat-square&logo=typescript&logoColor=D4D4D8)
+![React](https://img.shields.io/badge/React-262626?style=flat-square&logo=react&logoColor=D4D4D8)
+![Vite](https://img.shields.io/badge/Vite-262626?style=flat-square&logo=vite&logoColor=D4D4D8)
+![CSS](https://img.shields.io/badge/CSS-262626?style=flat-square&logo=css&logoColor=D4D4D8)
+![Vitest](https://img.shields.io/badge/Vitest-262626?style=flat-square&logo=vitest&logoColor=D4D4D8)
+
+</div>
+
+<details>
+<summary><b>Build from source</b></summary>
 
 ```sh
 git clone https://github.com/Paim41/manifest.git
@@ -123,7 +126,7 @@ npm ci
 npm run build:public
 ```
 
-Load the generated `dist-public/` folder through Chrome's extension manager.
+Load `dist-public/` through Chrome's extension manager.
 
 ```sh
 npm run typecheck
@@ -131,46 +134,61 @@ npm run lint
 npm test
 ```
 
-See `package.json` for additional project scripts.
+See [package.json](package.json) for additional scripts.
 
-## Repository structure
+</details>
+
+<details>
+<summary><b>Repository structure</b></summary>
 
 ```text
 .
-├── .github/                     # CI workflows
-├── companion-themes/            # Native Chrome themes
-├── docs/                        # Documentation and previews
-├── Manifest_Brand_Asset_Pack_V1.0/ # Original branding
-├── public/                      # Public assets
-├── scripts/                     # Build and packaging utilities
-├── src/                         # Extension dashboard
-├── website/                     # Legacy website source
-├── package.json
-└── vercel.json
+├── companion-themes/              # Native Chrome themes
+├── docs/                          # Documentation
+├── Manifest_Brand_Asset_Pack_V1.0/ # Original brand assets
+├── public/                        # Public assets
+├── scripts/                       # Build and packaging
+├── src/                           # Extension source
+└── website/                       # Legacy website source
 ```
 
-## Documentation
+</details>
 
-| Resource | Description |
-| --- | --- |
-| [Installation](docs/INSTALLATION.md) | Extension and theme setup |
-| [Privacy](docs/PRIVACY.md) | Data handling |
-| [Changelog](CHANGELOG.md) | Version history |
-| [Release notes](docs/releases/RELEASE_NOTES.md) | Release details |
-| [QA report](docs/development/QA_REPORT.md) | Functional verification |
-| [Asset attribution](docs/assets/ASSET_ATTRIBUTION.json) | Asset provenance |
-| [Third-party notices](docs/assets/THIRD_PARTY_NOTICES.md) | Third-party acknowledgements |
+## FAQ
 
-## Licensing
+<details>
+<summary>Does manifest require an account?</summary>
 
-See [LICENSE](LICENSE) for repository licensing terms and [third-party notices](docs/assets/THIRD_PARTY_NOTICES.md) for applicable asset and dependency terms.
+No dedicated manifest account is required. Preferences and imported media are stored locally.
+
+</details>
+<details>
+<summary>Does changing the dashboard accent change Chrome's native theme?</summary>
+
+No. Install the desired companion theme separately through Chrome's extension manager.
+
+</details>
+<details>
+<summary>Where can I report an issue?</summary>
+
+Use [GitHub Issues](https://github.com/Paim41/manifest/issues) and include the extension version, Chrome version and steps to reproduce. Avoid sharing private browser data.
+
+</details>
+
+## Resources
+
+[Installation](docs/INSTALLATION.md) · [Changelog](CHANGELOG.md) · [QA report](docs/development/QA_REPORT.md) · [Third-party notices](docs/assets/THIRD_PARTY_NOTICES.md) · [License](LICENSE)
 
 ---
 
 <div align="center">
 
-**manifest · Your browser. Your identity.**
+<a href="https://manifest.paim.my/"><img src="Manifest_Brand_Asset_Pack_V1.0/vector-motion/symbol-platinum.svg" width="40" alt="manifest symbol"></a>
+
+**Make every new tab yours.**
 
 Designed & developed by [Paim](https://github.com/Paim41/)
+
+[Website](https://manifest.paim.my/) · [Releases](https://github.com/Paim41/manifest/releases) · [Back to top](#)
 
 </div>
